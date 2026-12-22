@@ -1,0 +1,12 @@
+.env
+state/
+io/*
+!io/.keep
+node_modules/
+.venv/
+__pycache__/
+*.log
+langfuse-export*.tar.gz
+
+# task bundle (data, tasks with reference answers, scorer) is not distributed
+bundle/
